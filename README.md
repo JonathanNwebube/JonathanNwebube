@@ -28,8 +28,9 @@ I'm a final-year student interested in building practical software and applying 
 ### NHS Health Data Visualisation
 *University group project · Source code not published here*
 
-![Dashboard: eight interconnected visualisations](https://img.shields.io/badge/Dashboard-8%20interconnected%20visualisations-0F766E?style=flat-square)
+![Best Group Project Honourable Mention](https://img.shields.io/badge/Award-Honourable%20Mention-B45309?style=flat-square) ![Team ranking: 4th of 49 teams](https://img.shields.io/badge/Team%20ranking-4th%20of%2049-0F766E?style=flat-square) ![Dashboard: eight interconnected visualisations](https://img.shields.io/badge/Dashboard-8%20interconnected%20visualisations-0F766E?style=flat-square)
 
+- Our team received the **Best Group Project Honourable Mention** from the University of Nottingham's School of Computer Science on 13 May 2026. The team reported placing 4th out of 49 teams.
 - Collaborated on an interactive healthcare analytics dashboard.
 - My contribution focused on a responsive line chart analysing hospital admission trends across age groups.
 
