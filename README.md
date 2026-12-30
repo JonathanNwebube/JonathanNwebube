@@ -1,63 +1,59 @@
-<h1 align="center">Hi, I'm Jonathan 👋</h1>
+# Hi, I'm Jonathan Nwebube
 
-I'm a student at the University of Nottingham studying Computer Science with Artificial Intelligence.  
-I try to build clear, practical coding projects across web development, game development, and general software engineering.  
+**Final-year Computer Science with Artificial Intelligence student | University of Nottingham | Graduating 2027**
 
----
+I'm interested in building practical software and applying machine learning to real-world problems. My industry experience includes Python-based data transformation, data engineering and network analytics.
 
-## 🤖 What I Use:
+I'm seeking 2027 graduate opportunities in **AI engineering, machine learning, software engineering and data engineering**, in the UK and internationally.
 
-### Languages & Frameworks:  
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
+[LinkedIn](https://www.linkedin.com/in/jonathannwebube/) · [Email](mailto:jonwebube@gmail.com)
 
+## Selected projects
 
-### Databases:  
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) 
+### UniRoom — NLP Room Booking Assistant
+*Academic project · Source code not published here*
 
+- Developed a modular conversational assistant using TF-IDF, logistic regression, fuzzy matching and state-based dialogue management.
+- Improved intent classification accuracy from **40% to 76%** against a rule-based baseline on 50 held-out examples.
+- Passed all 65 automated tests.
 
-### Tools:  
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
----
+`Python` · `NLP` · `Machine learning` · `Testing`
 
-## 📫 Contact:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jonathannwebube) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jonwebube@gmail.com) 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### NHS Health Data Visualisation
+*University group project · Source code not published here*
 
----
+- Collaborated on an interactive healthcare analytics dashboard comprising eight interconnected visualisations.
+- My contribution focused on a responsive line chart analysing hospital admission trends across age groups.
 
-## 🚀 Projects
+`React` · `TypeScript` · `Recharts` · `Data visualisation`
 
-### 🌐 Web Development
-#### **Haulage Tracker**
-A web-based platform for tracking, managing, and scheduling truck haulage times in accordance with EU and AETR driving regulations.  
-👉 **[View on GitHub](https://github.com/JonathanNwebube/Truck-Haulage-Tracker)**    
+### Tattooing with AI
+*Final-year dissertation · In progress*
 
-#### **Database-Webapp**
-A web app for searching and adding vehicle and owner records via a Supabase database.  
-👉 **[View on GitHub](https://github.com/JonathanNwebube/Database-Webapp-COMP1004)**
+Researching artist-specific generative AI and responsible AI adoption in tattoo design, including consent and creative control.
 
----
+### [Wine Quality Analysis](https://github.com/JonathanNwebube/Wine-Quality-Analysis)
+Exploratory data analysis and predictive modelling of wine quality using Python, pandas, Matplotlib and scikit-learn.
 
-### 🎮 Game Development  
-#### **Frosty’s Downhill Dash**  
-A fast-paced, Christmas-themed arcade game built to explore gameplay loops and systems thinking.  
-👉 **[View on GitHub](https://github.com/JonathanNwebube/Frostys-Downhill-Dash-Game)**  
+`Python` · `scikit-learn` · `Jupyter`
 
-#### **Reversi/Othello Game**  
-A Java implementation of the Reversi/Othello game using the MVC pattern, including a custom GUI and full game-logic controller.  
-👉 **[View on GitHub](https://github.com/JonathanNwebube/Reversi-Othello-COMP1009)**  
+### [Truck Haulage Tracker](https://github.com/JonathanNwebube/Truck-Haulage-Tracker)
+Full-stack application for managing driver schedules and driving hours, with a relational database and role-based access.
 
----
+`Python` · `Flask` · `SQLAlchemy` · `HTML/CSS`
 
-### 🧰 General Programming:  
-#### **Wine Quality Analysis**  
-A Machine Learning project analysing the **Wine Quality dataset**  
-👉 **[View on GitHub](https://github.com/JonathanNwebube/Wine-Quality-Analysis)**  
+## Technical skills
 
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, SQL, Java, C, TypeScript, JavaScript |
+| AI and machine learning | NLP, TF-IDF, logistic regression, scikit-learn, cross-validation, model evaluation |
+| Data engineering and analytics | pandas, XML/CSV, JSON, Trino, Apache Superset, MySQL, SQLite, SQLAlchemy |
+| Software development | React, Flask, Recharts, Git, GitHub, GitLab, Linux, Jira, unittest |
 
+## More projects
 
-<br>
-> I’ll keep this area updated as I publish new work.
+- [Database Webapp](https://github.com/JonathanNwebube/Database-Webapp-COMP1004) — JavaScript and Supabase PostgreSQL application.
+- [Reversi/Othello](https://github.com/JonathanNwebube/Reversi-Othello-COMP1009) — Java implementation using the MVC design pattern.
+- [Frosty's Downhill Dash](https://github.com/JonathanNwebube/Frostys-Downhill-Dash-Game) — Python arcade game.
 
----
