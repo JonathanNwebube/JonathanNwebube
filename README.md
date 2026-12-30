@@ -1,63 +1,87 @@
-<h1 align="center">Hi, I'm Jonathan 👋</h1>
+<h1 align="center">Jonathan Nwebube</h1>
+<p align="center"><strong>Computer Science with Artificial Intelligence · University of Nottingham</strong></p>
+<p align="center">
+  <img alt="Graduating in 2027" src="https://img.shields.io/badge/Graduating-2027-0F766E?style=flat-square">
+  <img alt="Location: UK" src="https://img.shields.io/badge/Based%20in-United%20Kingdom-334155?style=flat-square">
+  <a href="https://www.linkedin.com/in/jonathannwebube/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square"></a>
+  <a href="mailto:jonwebube@gmail.com"><img alt="Email Jonathan" src="https://img.shields.io/badge/Email-Contact-475569?style=flat-square&logo=gmail&logoColor=white"></a>
+</p>
 
-I'm a student at the University of Nottingham studying Computer Science with Artificial Intelligence.  
-I try to build clear, practical coding projects across web development, game development, and general software engineering.  
+I'm a final-year student interested in building practical software and applying machine learning to real-world problems. My industry experience includes Python-based data transformation, data engineering and network analytics.
 
----
-
-## 🤖 What I Use:
-
-### Languages & Frameworks:  
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-
-
-### Databases:  
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) 
-
-
-### Tools:  
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
----
-
-## 📫 Contact:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jonathannwebube) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jonwebube@gmail.com) 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Seeking 2027 graduate opportunities** in AI engineering, machine learning, software engineering and data engineering, in the UK and internationally.
 
 ---
 
-## 🚀 Projects
+## Selected projects
 
-### 🌐 Web Development
-#### **Haulage Tracker**
-A web-based platform for tracking, managing, and scheduling truck haulage times in accordance with EU and AETR driving regulations.  
-👉 **[View on GitHub](https://github.com/JonathanNwebube/Truck-Haulage-Tracker)**    
+### UniRoom — NLP Room Booking Assistant
+*Academic project · Source code not published here*
 
-#### **Database-Webapp**
-A web app for searching and adding vehicle and owner records via a Supabase database.  
-👉 **[View on GitHub](https://github.com/JonathanNwebube/Database-Webapp-COMP1004)**
+![Intent accuracy: 76%](https://img.shields.io/badge/Intent%20accuracy-76%25-0F766E?style=flat-square) ![Rule-based baseline: 40%](https://img.shields.io/badge/Baseline-40%25-64748B?style=flat-square) ![65 automated tests passed](https://img.shields.io/badge/Automated%20tests-65%20passed-0F766E?style=flat-square)
+
+- Developed a modular conversational assistant using TF-IDF, logistic regression, fuzzy matching and state-based dialogue management.
+- Evaluated intent classification using 50 held-out examples against a rule-based baseline.
+
+`Python` · `NLP` · `Machine learning` · `Testing`
+
+### NHS Health Data Visualisation
+*University group project · Source code not published here*
+
+![Dashboard: eight interconnected visualisations](https://img.shields.io/badge/Dashboard-8%20interconnected%20visualisations-0F766E?style=flat-square)
+
+- Collaborated on an interactive healthcare analytics dashboard.
+- My contribution focused on a responsive line chart analysing hospital admission trends across age groups.
+
+`React` · `TypeScript` · `Recharts` · `Data visualisation`
+
+### Tattooing with AI
+*Final-year dissertation*
+
+![Status: in progress](https://img.shields.io/badge/Status-In%20progress-B45309?style=flat-square)
+
+Researching artist-specific generative AI and responsible AI adoption in tattoo design, including consent and creative control.
+
+### [Wine Quality Analysis](https://github.com/JonathanNwebube/Wine-Quality-Analysis)
+Exploratory data analysis and predictive modelling of wine quality using Python, pandas, Matplotlib and scikit-learn.
+
+`Python` · `scikit-learn` · `Jupyter`
+
+### [Truck Haulage Tracker](https://github.com/JonathanNwebube/Truck-Haulage-Tracker)
+Full-stack application for managing driver schedules and driving hours, with a relational database and role-based access.
+
+`Python` · `Flask` · `SQLAlchemy` · `HTML/CSS`
 
 ---
 
-### 🎮 Game Development  
-#### **Frosty’s Downhill Dash**  
-A fast-paced, Christmas-themed arcade game built to explore gameplay loops and systems thinking.  
-👉 **[View on GitHub](https://github.com/JonathanNwebube/Frostys-Downhill-Dash-Game)**  
+## Technical skills
 
-#### **Reversi/Othello Game**  
-A Java implementation of the Reversi/Othello game using the MVC pattern, including a custom GUI and full game-logic controller.  
-👉 **[View on GitHub](https://github.com/JonathanNwebube/Reversi-Othello-COMP1009)**  
+### Programming languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+
+### AI & machine learning
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NLP](https://img.shields.io/badge/NLP-0E7490?style=for-the-badge) ![Matplotlib](https://img.shields.io/badge/Matplotlib-186E9E?style=for-the-badge) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+### Data engineering & databases
+
+![Trino](https://img.shields.io/badge/Trino-DD00A1?style=for-the-badge&logo=trino&logoColor=white) ![Apache Superset](https://img.shields.io/badge/Apache_Superset-20A7C9?style=for-the-badge&logo=apachesuperset&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white) ![XML / CSV / JSON](https://img.shields.io/badge/XML%20%2F%20CSV%20%2F%20JSON-475569?style=for-the-badge)
+
+### Web development
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Flask](https://img.shields.io/badge/Flask-181717?style=for-the-badge&logo=flask&logoColor=white) ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+### Developer tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-20232A?style=for-the-badge&logo=linux&logoColor=FCC624) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![unittest](https://img.shields.io/badge/unittest-475569?style=for-the-badge)
+
+**ML methods:** TF-IDF, logistic regression, cross-validation and model evaluation.
 
 ---
 
-### 🧰 General Programming:  
-#### **Wine Quality Analysis**  
-A Machine Learning project analysing the **Wine Quality dataset**  
-👉 **[View on GitHub](https://github.com/JonathanNwebube/Wine-Quality-Analysis)**  
+## More projects
 
-
-
-<br>
-> I’ll keep this area updated as I publish new work.
-
----
+- [Database Webapp](https://github.com/JonathanNwebube/Database-Webapp-COMP1004) — JavaScript and Supabase PostgreSQL application.
+- [Reversi/Othello](https://github.com/JonathanNwebube/Reversi-Othello-COMP1009) — Java implementation using the MVC design pattern.
+- [Frosty's Downhill Dash](https://github.com/JonathanNwebube/Frostys-Downhill-Dash-Game) — Python arcade game.
